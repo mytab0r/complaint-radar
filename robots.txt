@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mytab0r.github.io/complaint-radar/sitemap.xml
